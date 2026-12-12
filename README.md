@@ -20,7 +20,7 @@ An interactive Power BI reporting project focused on pharmacy operations, with r
 
 
 <p align="center">
-  <img src="pharma_dashboard.png" alt="Pharmacy BI dashboard overview" width="100%">
+  <img src="images/pharma_dashboard.png" alt="Pharmacy BI dashboard overview" width="100%">
 </p>
 
 ---
@@ -47,7 +47,7 @@ This dashboard groups these analytical topics into a single report. The actual r
 ### 1. Executive Analysis
 
 <p align="center">
-  <img src="executive%20analysis.png" alt="Executive Analysis page" width="100%">
+  <img src="images/executive%20analysis.png" alt="Executive Analysis page" width="100%">
 </p>
 
 The executive page is structured around high-level business indicators and performance views, including configured measures for revenue, customers, transactions, profit margin, and profit, alongside sales trends and category, medicine, and manufacturer breakdowns.
@@ -55,7 +55,7 @@ The executive page is structured around high-level business indicators and perfo
 ### 2. Sales & Customer Analysis
 
 <p align="center">
-  <img src="sales_Analysis.png" alt="Sales and Customer Analysis page" width="100%">
+  <img src="images/sales_Analysis.png" alt="Sales and Customer Analysis page" width="100%">
 </p>
 
 This page is designed to explore customer and sales patterns. Its configured views include average bill value, customer-level revenue, medicine-level profit, sales by day and time slot, and top or frequent customer analysis.
@@ -63,7 +63,7 @@ This page is designed to explore customer and sales patterns. Its configured vie
 ### 3. Inventory & Expiry Monitoring
 
 <p align="center">
-  <img src="inventory_%26_expiry.png" alt="Inventory and Expiry Monitoring page" width="100%">
+  <img src="images/inventory_%26_expiry.png" alt="Inventory and Expiry Monitoring page" width="100%">
 </p>
 
 This page focuses on stock and expiry-related monitoring. Configured indicators include expired medicines, medicines expiring within selected time windows, inventory loss, potential revenue at risk, and medicine/category-level expiry views.
@@ -71,7 +71,7 @@ This page focuses on stock and expiry-related monitoring. Configured indicators 
 ### 4. Low Stock & Out-of-Stock Monitoring
 
 <p align="center">
-  <img src="low_Stock.png" alt="Low Stock and Out-of-Stock Analysis page" width="100%">
+  <img src="images/low_Stock.png" alt="Low Stock and Out-of-Stock Analysis page" width="100%">
 </p>
 
 This page is intended to highlight medicines that may require replenishment. Its configured views include low-stock count, out-of-stock medicines, reorder-level information, medicine-level stock availability, and stock-status analysis.
